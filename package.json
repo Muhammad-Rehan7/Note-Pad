@@ -4,9 +4,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "NODE_ENV=development node --watch backend/scr/server.js",
+    "dev": " node --watch backend/scr/server.js",
     "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend",
-    "start": "NODE_ENV=production node backend/scr/server.js"
+    "start": " node backend/scr/server.js"
   },
   "keywords": [],
   "author": "",
